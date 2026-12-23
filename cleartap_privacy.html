@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <title>隐私政策 · 明点</title>
+  <style>
+    :root {
+      --primary: #1A6BFF;
+      --bg: #F5F6F8;
+      --card: #FFFFFF;
+      --card-soft: #F8FAFD;
+      --text: #1A1A1A;
+      --text-secondary: #4A4A4A;
+      --text-muted: #6B7280;
+      --border: #E5E9F0;
+      --warn-bg: #FFF7E6;
+      --warn-border: #F5A623;
+      --warn-text: #8A4B00;
+      --ok-bg: #ECFDF5;
+      --ok-text: #166534;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --primary: #6EA8FF;
+        --bg: #000000;
+        --card: #1C1C1C;
+        --card-soft: #262626;
+        --text: #FFFFFF;
+        --text-secondary: #D1D5DB;
+        --text-muted: #A1A1AA;
+        --border: #333333;
+        --warn-bg: #3A2A00;
+        --warn-border: #D9A441;
+        --warn-text: #FFD966;
+        --ok-bg: #12351F;
+        --ok-text: #86EFAC;
+      }
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    html { font-size: 18px; -webkit-text-size-adjust: 100%; }
+    body {
+      font-family: "HarmonyOS Sans SC", "PingFang SC", "Microsoft YaHei", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+      padding: 16px;
+      padding-bottom: calc(40px + env(safe-area-inset-bottom));
+      -webkit-font-smoothing: antialiased;
+      word-break: break-word;
+    }
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--card);
+      border-radius: 24px;
+      box-shadow: 0 8px 28px rgba(0,0,0,.06);
+      padding: 30px 24px 34px;
+      border: 1px solid rgba(0,0,0,.03);
+    }
+    .header { text-align: center; padding-bottom: 20px; border-bottom: 1px solid var(--border); margin-bottom: 24px; }
+    h1 { font-size: 1.5rem; line-height: 1.4; font-weight: 800; color: var(--text); margin-bottom: 8px; }
+    .subhead { font-size: .95rem; color: var(--text-muted); }
+    h2 {
+      font-size: 1.22rem;
+      line-height: 1.45;
+      font-weight: 700;
+      color: var(--text);
+      margin: 28px 0 12px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    h2::before {
+      content: "";
+      width: 5px; height: 22px;
+      background: var(--primary);
+      border-radius: 4px;
+      flex-shrink: 0;
+    }
+    p, li { font-size: 1.02rem; color: var(--text-secondary); }
+    p { margin-bottom: 10px; }
+    strong { color: var(--text); font-weight: 700; }
+    ul { padding-left: 22px; margin-bottom: 12px; }
+    li { margin-bottom: 8px; }
+    .card {
+      background: var(--card-soft);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 16px 18px;
+      margin: 12px 0 18px;
+    }
+    .card p:last-child, .card ul:last-child { margin-bottom: 0; }
+    .highlight {
+      background: var(--warn-bg);
+      border-left: 5px solid var(--warn-border);
+      color: var(--warn-text);
+      padding: 14px 16px;
+      border-radius: 10px;
+      margin: 12px 0;
+      font-size: 1rem;
+    }
+    .highlight strong { color: var(--warn-text); }
+    .ok-box {
+      background: var(--ok-bg);
+      color: var(--ok-text);
+      padding: 14px 16px;
+      border-radius: 10px;
+      margin: 12px 0;
+      font-size: 1rem;
+    }
+    .table-wrap { overflow-x: auto; margin-top: 8px; }
+    table { width: 100%; border-collapse: collapse; font-size: .98rem; min-width: 520px; }
+    th, td { padding: 11px 8px; border-bottom: 1px solid var(--border); text-align: left; vertical-align: top; color: var(--text-secondary); }
+    th { color: var(--text); font-weight: 700; }
+    tr:last-child td { border-bottom: none; }
+    .contact-box {
+      background: var(--card-soft);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 18px;
+      text-align: center;
+    }
+    .contact-box p { margin-bottom: 10px; }
+    .email {
+      display: inline-block;
+      padding: 10px 16px;
+      border-radius: 12px;
+      background: rgba(26,107,255,.08);
+      color: var(--primary);
+      font-weight: 700;
+      font-size: 1.1rem;
+      text-decoration: none;
+      word-break: break-all;
+      user-select: all;
+      -webkit-user-select: all;
+    }
+    hr { border: none; border-top: 1px solid var(--border); margin: 26px 0 18px; }
+    .footer-note { text-align: center; font-size: .9rem; color: var(--text-muted); line-height: 1.7; }
+    @media (max-width: 480px) {
+      html { font-size: 17px; }
+      body { padding: 10px; padding-bottom: calc(30px + env(safe-area-inset-bottom)); }
+      .container { padding: 22px 16px 26px; border-radius: 18px; }
+      h1 { font-size: 1.35rem; }
+      h2 { font-size: 1.14rem; }
+    }
+  </style>
+</head>
+<body>
+<div class="container">
+  <div class="header">
+    <h1>隐私政策</h1>
+    <div class="subhead">明点 · 生效日期：2026年12月20日</div>
+  </div>
+
+  <div class="ok-box">
+    <strong>简要说明：</strong>明点无需注册登录，不设开发者服务器，不接入广告、统计或推送 SDK。除系统能力及您主动使用的分享/购买外，您的识别历史、语音备忘录、用药提醒、SOS 号码、倒计时状态和关怀模式设置均保存在本机。
+  </div>
+
+  <h2>一、我们处理哪些信息</h2>
+  <div class="card">
+    <p>为实现对应功能，本应用仅在您的设备本地处理以下信息：</p>
+    <ul>
+      <li><strong>关怀模式设置：</strong>字号、高对比度、语音播报、按键播报、整点报时、长按灵敏度等偏好；</li>
+      <li><strong>计算器数据：</strong>当前输入与最近计算历史（仅保存在内存或本地）；</li>
+      <li><strong>倒计时数据：</strong>倒计时结束时间、提醒 ID、通知 ID、快捷分钟数；</li>
+      <li><strong>用药提醒：</strong>您输入的药品名称、提醒时间、紧急标记和本地提醒 ID；</li>
+      <li><strong>放大镜文字识别：</strong>识别结果、识别时间及您主动保存的识别历史；</li>
+      <li><strong>语音备忘录：</strong>点击开始录音，原声保存在本机，可随时回放；</li>
+      <li><strong>SOS：</strong>您主动输入的紧急联系人号码及悬浮按钮位置；</li>
+      <li><strong>导出文件：</strong>您主动导出 PDF 时在应用缓存目录生成的临时 PDF，以及您通过系统文件选择器保存到指定位置的文件。</li>
+    </ul>
+    <p>本应用<strong>不要求登录账号，不收集您的姓名、性别、生日、通讯录、通话记录、精确位置、广告标识符（OAID/IDFA）或设备日志</strong>。</p>
+  </div>
+
+  <h2>二、权限与系统能力说明</h2>
+  <div class="card">
+    <p>权限均在您首次使用对应功能时申请，并在申请前说明用途；拒绝后对应功能不可用，其他功能不受影响。</p>
+    <div class="table-wrap">
+      <table>
+        <thead>
+        <tr><th>权限 / 能力</th><th>使用场景</th><th>是否可拒绝</th></tr>
+        </thead>
+        <tbody>
+        <tr><td>相机</td><td>手电筒；放大镜预览、变焦、补光、冻结、文字识别取帧</td><td>可拒绝，手电筒/放大镜不可用</td></tr>
+        <tr><td>麦克风</td><td>语音备忘录录音并转文字</td><td>可拒绝，仍可查看已保存备忘录</td></tr>
+        <tr><td>通知 / 代理提醒</td><td>倒计时结束提醒、用药提醒、本地通知兜底</td><td>可拒绝，提醒无法弹出</td></tr>
+        <tr><td>震动</td><td>按键确认、状态变化、倒计时/提醒触觉反馈</td><td>可拒绝或关闭，不影响核心功能</td></tr>
+        <tr><td>系统拨号</td><td>SOS 拉起系统拨号界面，由您确认拨打</td><td>不读取通话记录/通讯录，不后台自动拨号</td></tr>
+        <tr><td>文件选择器 / 分享</td><td>您主动导出或分享 PDF</td><td>仅在您操作时调用，不申请全盘存储权限</td></tr>
+        <tr><td>剪贴板</td><td>您主动点击“复制”时写入</td><td>不后台读取剪贴板</td></tr>
+        <tr><td>网络</td><td>如启用应用内购买/恢复购买及华为平台服务时使用</td><td>基础本地工具可离线使用</td></tr>
+        <tr><td>桌面小组件</td><td>展示时钟、倒计时状态，点击进入应用</td><td>可移除，不影响应用内功能</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="highlight">
+      文字识别由设备端系统能力提供；语音识别由设备支持的语音识别能力完成；PDF 预览/分享/保存和系统拨号依赖系统能力。具体处理遵循设备系统及华为平台的隐私规则。
+    </div>
+  </div>
+
+  <h2>三、信息存储、保留与删除</h2>
+  <div class="card">
+    <ul>
+      <li>应用设置、识别历史、语音备忘录、用药提醒、SOS 号码、倒计时状态等通过系统本地存储保存在您的设备应用沙箱内。</li>
+      <li>数据保留至您主动删除、清除应用数据或卸载应用；卸载后本地数据将被删除，且无法恢复。</li>
+      <li>您可以在应用内编辑或删除识别历史、语音备忘录、用药提醒；取消倒计时会同步取消对应提醒和本地通知。</li>
+      <li>导出 PDF 仅保存在您通过系统文件选择器选择的位置；本应用不上传至开发者服务器。</li>
+    </ul>
+  </div>
+
+  <h2>四、信息共享、转让与第三方</h2>
+  <div class="card">
+    <p>我们不会向开发者服务器上传您的本地记录，也不会向广告、统计或数据交易第三方提供您的个人信息。</p>
+    <p>以下场景由系统或平台能力处理：</p>
+    <ul>
+      <li><strong>应用内购买 / 恢复购买：</strong>如启用，由华为应用市场/华为账号体系处理支付和订单；</li>
+      <li><strong>系统拨号：</strong>SOS 通过系统拨号界面发起；</li>
+      <li><strong>文件保存与分享：</strong>通过系统文件选择器和分享面板完成；</li>
+      <li><strong>系统识别能力：</strong>文字识别、语音识别由设备系统能力提供。</li>
+    </ul>
+    <p>除法律法规要求或有权机关依法要求外，我们不会对外提供您的本地数据。</p>
+  </div>
+
+  <h2>五、您的权利</h2>
+  <ul>
+    <li>查询、更正、编辑或删除本地识别历史、语音备忘录、用药提醒、SOS 号码；</li>
+    <li>在系统设置中撤回相机、麦克风、通知等权限；</li>
+    <li>关闭语音播报、震动、桌面小组件或直接卸载本应用；</li>
+    <li>如启用高级版，可通过同一华为账号“恢复购买”找回权益；支付相关权利按华为平台规则处理；</li>
+    <li>通过本政策末尾邮箱联系我们咨询隐私问题。</li>
+  </ul>
+
+  <h2>六、未成年人保护</h2>
+  <p>本应用为日常辅助工具，不设账号体系。未满十四周岁的未成年人应在父母或其他监护人同意和指导下使用；监护人应关注用药提醒、SOS 号码和语音备忘录等本地内容。我们不会有意收集儿童个人信息。</p>
+
+  <h2>七、安全措施</h2>
+  <div class="card">
+    <ul>
+      <li>最小权限原则：仅在对应功能触发时申请权限并说明用途；</li>
+      <li>本地隔离：数据保存在应用沙箱，不主动上传服务器；</li>
+      <li>导出控制：仅在您主动操作时通过系统文件选择器导出或分享。</li>
+    </ul>
+    <div class="highlight">
+      请妥善保管您的设备锁屏密码，注意他人借用设备、截图、录屏或分享导出文件可能带来的隐私风险。放大镜、语音备忘录和 OCR 内容请勿用于侵犯他人隐私或合法权益。
+    </div>
+  </div>
+
+  <h2>八、政策更新</h2>
+  <p>我们可能根据法律法规、系统能力或功能调整更新本隐私政策，并通过应用内页面或发布渠道公布。更新后您继续使用本应用，视为接受更新后的政策；如不同意，请停止使用并卸载应用。</p>
+
+  <h2>九、联系我们</h2>
+  <div class="contact-box">
+    <p>如对本隐私政策有疑问，或需要协助处理本地数据、权限、购买恢复等问题，请联系：</p>
+    <a class="email" href="mailto:2811216189@qq.com">2811216189@qq.com</a>
+    <p style="margin-top: 10px; font-size: .92rem; color: var(--text-muted);">建议附上设备型号、系统版本和问题描述，以便更快处理。</p>
+  </div>
+
+  <hr>
+  <div class="footer-note">
+    感谢您使用明点<br>
+    © 2026 明点 · 保留所有权利
+  </div>
+</div>
+</body>
+</html>
