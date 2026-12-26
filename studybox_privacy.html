@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>隐私政策 - 轻学盒</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "HarmonyOS Sans", "PingFang SC", sans-serif; line-height: 1.7; color: #1E293B; background: #F8FAFC; padding: 20px 16px 40px; font-size: 15px; }
+    h1 { font-size: 22px; font-weight: 700; color: #0F172A; margin-bottom: 6px; }
+    .meta { font-size: 13px; color: #64748B; margin-bottom: 18px; }
+    .summary { background: #EFF6FF; border: 1px solid #BFDBFE; border-radius: 12px; padding: 14px 16px; margin-bottom: 20px; color: #1E40AF; font-size: 14px; }
+    h2 { font-size: 17px; font-weight: 600; color: #0F172A; margin: 22px 0 10px; border-left: 4px solid #2563EB; padding-left: 10px; }
+    p { margin-bottom: 12px; color: #334155; }
+    ul { padding-left: 20px; margin-bottom: 14px; }
+    li { margin-bottom: 8px; color: #334155; }
+    table { width: 100%; border-collapse: collapse; margin: 14px 0; background: #FFFFFF; border-radius: 10px; overflow: hidden; font-size: 13px; }
+    th, td { border: 1px solid #E2E8F0; padding: 10px; text-align: left; }
+    th { background: #F1F5F9; font-weight: 600; color: #0F172A; }
+    .footer { margin-top: 32px; text-align: center; font-size: 12px; color: #94A3B8; }
+    @media (prefers-color-scheme: dark) {
+      body { background: #0F172A; color: #F1F5F9; }
+      h1, h2 { color: #F8FAFC; }
+      p, li { color: #CBD5E1; }
+      .summary { background: #1E3A8A33; border-color: #1D4ED8; color: #93C5FD; }
+      table { background: #1E293B; }
+      th { background: #334155; color: #F8FAFC; }
+      th, td { border-color: #334155; }
+    }
+  </style>
+</head>
+<body>
+<h1>隐私政策</h1>
+<div class="meta">轻学盒 (StudyBox) · 生效日期：2026年12月25日</div>
+
+<div class="summary">
+  <strong>核心承诺：</strong>轻学盒无需注册登录，不设开发者业务服务器，不接入任何第三方广告、统计或推送 SDK。您的照片、文字识别、PDF 合成、GPA 成绩、倒计时与直尺校准数据均仅在您的设备本地处理与保存。
+</div>
+
+<h2>一、我们如何处理您的信息</h2>
+<p>本应用坚持最小化数据原则，不要求您提供手机号、邮箱或注册账号，<strong>不收集您的姓名、地理位置、通讯录、通话记录、广告标识符（OAID）或后台行为日志</strong>。以下数据仅保存在您的设备本地应用沙箱中：</p>
+<ul>
+  <li><strong>偏好与配置：</strong>首页显示工具列表、物理直尺校准系数、Pro 解锁状态缓存；</li>
+  <li><strong>学习与时间记录：</strong>您设置的考试倒计时名称与日期、期末绩点 (GPA) 课程学分与成绩；</li>
+  <li><strong>临时媒体文件：</strong>您选择图片合成 PDF 或进行离线 OCR、证件照抠图时，在应用缓存目录生成的临时处理文件，以及您主动导出保存的文件。</li>
+</ul>
+
+<h2>二、权限与系统能力说明</h2>
+<table>
+  <tr>
+    <th>系统能力 / 权限</th>
+    <th>使用场景与隐私保护机制</th>
+  </tr>
+  <tr>
+    <td>相册与文件选择器<br>(PhotoViewPicker / DocumentViewPicker)</td>
+    <td>仅在您主动点击选图或导出 PDF/证件照时调用系统安全选择器单次授权，<strong>不申请全局相册与存储读写权限</strong>。</td>
+  </tr>
+  <tr>
+    <td>端侧视觉引擎<br>(Core Vision Kit)</td>
+    <td>拍照取字 (OCR) 与证件照人像分割完全运行于设备本地 NPU/CPU，图片数据不离开本机。</td>
+  </tr>
+  <tr>
+    <td>网络能力<br>(INTERNET)</td>
+    <td>日常所有 12 款学习与生活工具均可完全断网使用；<strong>仅在您主动点击购买或恢复购买 Pro 会员时</strong>，调用华为应用内购买服务 (IAP Kit) 联网校验订单。</td>
+  </tr>
+  <tr>
+    <td>剪贴板与触感震动</td>
+    <td>仅在您主动点击“复制”时写入剪贴板，绝不后台读取剪贴板；震动仅用于按键与刻度触觉反馈。</td>
+  </tr>
+  <tr>
+    <td>桌面服务卡片<br>(Form Kit)</td>
+    <td>在桌面展示本地计算的考试倒计时剩余天数，点击卡片跳转至应用内配置页。</td>
+  </tr>
+</table>
+
+<h2>三、信息存储与第三方服务说明</h2>
+<p>您的本地配置与课程记录通过系统 `Preferences` 存储在应用沙箱内，卸载应用或清除应用数据后将彻底删除且无法恢复。</p>
+<p>本应用未集成任何第三方商业 SDK。仅在您使用「轻学盒 Pro」购买或恢复购买功能时，由华为应用市场 / 华为账号服务（IAP Kit）处理支付与订单验证，遵循华为官方隐私规范。</p>
+
+<h2>四、未成年人保护</h2>
+<p>本应用面向全学段学生提供纯本地辅助工具，不设社交与账号体系，不会主动收集任何未成年人个人信息。未满十八周岁的未成年人建议在监护人知情与指导下使用本应用及应用内购买功能。</p>
+
+<h2>五、联系我们</h2>
+<p>如您对本隐私政策或本地数据处理有任何疑问，请通过邮箱联系我们：<strong>2811216189@qq.com</strong></p>
+
+<div class="footer">感谢您信任轻学盒 © 2026 轻学盒 (StudyBox) · 保留所有权利</div>
+</body>
+</html>
